@@ -1,0 +1,2 @@
+# Enterprise-Network-Design-Implementation-using-Cisco-Packet-Tracer
+This project designs an enterprise network in Cisco Packet Tracer using VLSM for subnetting, static routing, and essential servers (DNS, DHCP, HTTP, TFTP). The DNS resolves WWW.FCIT.COM , the HTTP server hosts a project webpage, and the DHCP provides automatic IPs in one LAN. All configurations are saved on the TFTP server to ensure connectivity. 
